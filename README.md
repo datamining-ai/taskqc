@@ -9,7 +9,17 @@
 ![License](https://img.shields.io/badge/license-MIT-blue) ![Python](https://img.shields.io/badge/python-3.11%2B-orange) ![Dependencies](https://img.shields.io/badge/runtime%20dependencies-zero-brightgreen)
 
 
-### Live browser versions (100% client-side, files stay on your machine)
+### Live browser tools (100% client-side)
+
+Zero-upload decision & benchmark tools (pure parameter clicks, nothing to upload):
+
+| Tool | Direct link |
+| --- | --- |
+| Benchmark Rankings & Comparison Radar | https://www.datamining.cloud/tools/benchmark-radar/ |
+| Model Weakness Diagnosis | https://www.datamining.cloud/tools/model-gaps/ |
+| Eval & Data Blueprint Advisor | https://www.datamining.cloud/tools/eval-advisor/ |
+
+Offline QA tools (files stay on your machine in browser memory):
 
 | Tool | Direct link |
 | --- | --- |
