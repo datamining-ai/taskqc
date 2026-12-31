@@ -1,0 +1,40 @@
+name: "TaskQC — Harbor & Post-Training Data QA"
+description: "Lint RL task packages for leaks, reward-hacking surfaces, stale SHA256 manifests and license risks. By DataRSI."
+brand:
+  color: orange
+  icon: check-circle
+author: "DataRSI"
+inputs:
+  paths:
+    description: "Space-separated task directories or .zip archives to check"
+    required: false
+    default: "."
+  fail-on:
+    description: "Severity threshold that fails the job (error | warning | never)"
+    required: false
+    default: "error"
+  sarif-file:
+    description: "Path for SARIF v2.1.0 output (uploadable to GitHub Code Scanning)"
+    required: false
+    default: "taskqc-results.sarif"
+runs:
+  using: "composite"
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.11"
+    - name: Install taskqc
+      shell: bash
+      run: python -m pip install "${{ github.action_path }}"
+    - name: Run taskqc check (Markdown summary)
+      shell: bash
+      run: |
+        echo "## TaskQC Package QA Report" >> "$GITHUB_STEP_SUMMARY"
+        taskqc check ${{ inputs.paths }} --format markdown --no-color >> "$GITHUB_STEP_SUMMARY" || true
+    - name: Export SARIF
+      shell: bash
+      run: taskqc check ${{ inputs.paths }} --format sarif --uri-base "." --out "${{ inputs.sarif-file }}" --no-color
+    - name: Enforce fail-on threshold
+      shell: bash
+      run: taskqc check ${{ inputs.paths }} --fail-on "${{ inputs.fail-on }}" --no-color

@@ -1,0 +1,25 @@
+schema_version = "1.4"
+
+[task]
+name = "datarisi-synthetic/interval-merge-01"
+description = "Original interval merge task with boundary and non-mutation checks."
+keywords = ["python", "algorithms", "synthetic-example"]
+
+[metadata]
+difficulty = "L2"
+calibration_pass_rate = 0.375
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 900
+
+[verifier]
+network_mode = "no-network"
+timeout_sec = 120
+environment_mode = "separate"
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 300
+cpus = 2
+memory_mb = 2048

@@ -1,0 +1,6 @@
+- id: taskqc-check
+  name: taskqc check (Harbor task QA)
+  entry: taskqc check --fail-on warning
+  language: python
+  pass_filenames: true
+  files: '(task\.toml|instruction\.md|SHA256SUMS|Dockerfile)$'
