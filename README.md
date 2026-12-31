@@ -8,6 +8,17 @@
 
 ![License](https://img.shields.io/badge/license-MIT-blue) ![Python](https://img.shields.io/badge/python-3.11%2B-orange) ![Dependencies](https://img.shields.io/badge/runtime%20dependencies-zero-brightgreen)
 
+
+### Live browser versions (100% client-side, files stay on your machine)
+
+| Tool | Direct link |
+| --- | --- |
+| Task Package QA (TC001–TC015) | https://www.datamining.cloud/tools/package-check/ |
+| Passband & GRPO Signal Filter | https://www.datamining.cloud/tools/passband/ |
+| Agent Trace Audit | https://www.datamining.cloud/tools/trace-audit/ |
+| Benchmark Significance & Sample Size | https://www.datamining.cloud/tools/significance/ |
+| Effective Cost per Accepted Task (TCO) & RFQ Generator | https://www.datamining.cloud/tools/tco/ |
+
 ---
 
 ## Why this exists

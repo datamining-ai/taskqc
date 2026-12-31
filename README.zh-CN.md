@@ -6,6 +6,17 @@
 
 [English README](README.md) · [在线网页版（免安装）](https://www.datamining.cloud/tools/) · [规则手册](docs/rules.md)
 
+
+### 在线网页版直达（纯浏览器本地计算，文件不上传服务器）
+
+| 工具 | 直达链接 |
+| --- | --- |
+| 题包体检（TC001–TC015） | https://www.datamining.cloud/tools/package-check/ |
+| 通过率窗口与 GRPO 信号筛选 | https://www.datamining.cloud/tools/passband/ |
+| Agent 轨迹真实性审计 | https://www.datamining.cloud/tools/trace-audit/ |
+| 分差显著性与样本量计算 | https://www.datamining.cloud/tools/significance/ |
+| 有效入库单价（TCO）与验收规格书生成 | https://www.datamining.cloud/tools/tco/ |
+
 ---
 
 ## 为什么做这套工具

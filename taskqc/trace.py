@@ -48,7 +48,7 @@ def normalize_messages(messages: list[Any]) -> list[dict[str, Any]]:
                     cid = str(b.get("id", ""))
                     call_ids.append(cid)
                     call_names.append(str(b.get("name", "unknown")))
-                    texts.append(json.dumps(b.get("input", {}), ensure_ascii=False, sort_keys=True))
+                    texts.append(json.dumps(b.get("input", {}), ensure_ascii=False, sort_keys=True, separators=(",", ":")))
                 elif t == "tool_result":
                     result_ids.append(str(b.get("tool_use_id", b.get("tool_call_id", ""))))
                     c = b.get("content", "")
@@ -80,7 +80,7 @@ def normalize_messages(messages: list[Any]) -> list[dict[str, Any]]:
                     call_ids.append(cid)
                     call_names.append(str(fn.get("name", tc.get("name", "unknown"))))
                     args = fn.get("arguments", tc.get("arguments", ""))
-                    texts.append(args if isinstance(args, str) else json.dumps(args, ensure_ascii=False, sort_keys=True))
+                    texts.append(args if isinstance(args, str) else json.dumps(args, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
 
         # tool role with tool_call_id
         if role == "tool":

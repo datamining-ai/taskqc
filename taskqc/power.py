@@ -50,6 +50,10 @@ def mcnemar_exact(b: int, c: int) -> float:
     if n == 0:
         return 1.0
     k = min(b, c)
+    if n > 900:
+        # normal approximation with continuity correction avoids float overflow for huge n
+        z = (k - n / 2.0 + 0.5) / math.sqrt(n / 4.0)
+        return min(1.0, max(0.0, 2.0 * norm_cdf(z)))
     # compute sum_{i=0..k} comb(n, i) / 2^n using recurrence
     term = 1.0  # i = 0
     total = 1.0
@@ -107,7 +111,7 @@ def power_at_n(vd: float, delta: float, n: int, alpha: float = 0.05) -> float:
     se = math.sqrt(vd / n)
     z_crit = norm_ppf(1.0 - alpha / 2.0)
     mu = abs(delta) / se
-    return (1.0 - norm_cdf(z_crit - mu)) + norm_cdf(-z_crit - mu)
+    return min(1.0, max(0.0, (1.0 - norm_cdf(z_crit - mu)) + norm_cdf(-z_crit - mu)))
 
 
 def required_n(vd: float, delta: float, power: float = 0.8, alpha: float = 0.05) -> int:
