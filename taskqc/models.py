@@ -119,7 +119,7 @@ def to_sarif(tool: str, findings: list[Finding], rules: list[RuleSpec], uri_base
             "tool": {
                 "driver": {
                     "name": tool,
-                    "informationUri": "https://www.datamining.cloud/tools/",
+                    "informationUri": "https://www.datarsi.tech/tools/",
                     "rules": [
                         {
                             "id": r.rule_id,

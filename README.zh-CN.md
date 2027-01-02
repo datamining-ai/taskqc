@@ -1,21 +1,21 @@
 # taskqc（中文说明）
 
-> 后训练数据与 RL 环境的**验收体检工具箱** —— 由 **[DataRSI](https://www.datamining.cloud)** 开源维护。
+> 后训练数据与 RL 环境的**验收体检工具箱** —— 由 **[DataRSI](https://www.datarsi.tech)** 开源维护。
 >
 > 把题包泄露、评分器可被钻空子、通过率不在窗口、轨迹合成嫌疑与“把噪声当提升”这六类验收高频打回原因，变成可以写进 CI 的自动检查。
 
-[English README](README.md) · [在线网页版（免安装）](https://www.datamining.cloud/tools/) · [规则手册](docs/rules.md)
+[English README](README.md) · [在线网页版（免安装）](https://www.datarsi.tech/tools/) · [规则手册](docs/rules.md)
 
 
 ### 在线网页版直达（纯浏览器本地计算，文件不上传服务器）
 
 | 工具 | 直达链接 |
 | --- | --- |
-| 题包体检（TC001–TC015） | https://www.datamining.cloud/tools/package-check/ |
-| 通过率窗口与 GRPO 信号筛选 | https://www.datamining.cloud/tools/passband/ |
-| Agent 轨迹真实性审计 | https://www.datamining.cloud/tools/trace-audit/ |
-| 分差显著性与样本量计算 | https://www.datamining.cloud/tools/significance/ |
-| 有效入库单价（TCO）与验收规格书生成 | https://www.datamining.cloud/tools/tco/ |
+| 题包体检（TC001–TC015） | https://www.datarsi.tech/tools/package-check/ |
+| 通过率窗口与 GRPO 信号筛选 | https://www.datarsi.tech/tools/passband/ |
+| Agent 轨迹真实性审计 | https://www.datarsi.tech/tools/trace-audit/ |
+| 分差显著性与样本量计算 | https://www.datarsi.tech/tools/significance/ |
+| 有效入库单价（TCO）与验收规格书生成 | https://www.datarsi.tech/tools/tco/ |
 
 ---
 
@@ -54,7 +54,7 @@ taskqc tco --vendor "name=低价商A,price=120,first_pass=0.45,final_yield=0.6,r
 ```
 
 也可以打开网页版直接用（纯前端本地计算，文件不上传任何服务器）：
-`https://www.datamining.cloud/tools/`
+`https://www.datarsi.tech/tools/`
 
 ## 子命令对照
 
@@ -72,8 +72,8 @@ CLI 运行时**零网络请求**，完全离线运行；网页版全部在浏览
 
 ## 联系 DataRSI
 
-- 官网：https://www.datamining.cloud
-- 在线工具：https://www.datamining.cloud/tools/
+- 官网：https://www.datarsi.tech
+- 在线工具：https://www.datarsi.tech/tools/
 - 邮箱：contact@datamining.cloud
 
 MIT License。品牌署名统一为 **DataRSI**。

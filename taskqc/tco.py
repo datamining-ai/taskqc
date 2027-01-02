@@ -124,7 +124,7 @@ def generate_rfq_zh(cfg: dict[str, Any]) -> str:
     lines = [
         "# 后训练数据 / RL 环境交付验收技术规格书（招标/合同附件模板）",
         "",
-        "> 由 DataRSI taskqc 生成 — https://www.datamining.cloud/tools/tco/",
+        "> 由 DataRSI taskqc 生成 — https://www.datarsi.tech/tools/tco/",
         "",
         "## 一、商务与验收口径",
         f"- **计费单位**：{pm}",
@@ -161,7 +161,7 @@ def generate_rfq(opts: dict[str, Any] | None = None) -> str:
     lines = [
         "# Post-Training Data / RL Environment Acceptance Specification (RFQ Annex)",
         "",
-        "> Generated with taskqc by DataRSI — https://www.datamining.cloud/tools/",
+        "> Generated with taskqc by DataRSI — https://www.datarsi.tech/tools/",
         "",
         "## 1. Commercial & Acceptance Basis",
         f"- **Billing unit**: {'Charged per ACCEPTED item only; rejected/reworked items do not count toward delivery quota.' if cfg['pricing_unit'] == 'accepted' else 'Charged per delivered item (buyer bears scrap risk — see yield SLA below).'}",

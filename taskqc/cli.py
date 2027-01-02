@@ -16,7 +16,7 @@ from .power import paired_analysis, planning_analysis
 from .tco import analyze_vendors, generate_rfq
 from .trace import audit_traces, parse_jsonl
 
-WEB_BASE = "https://www.datamining.cloud/tools/"
+WEB_BASE = "https://www.datarsi.tech/tools/"
 
 
 def _localize(findings: list[Finding], lang: str) -> list[Finding]:
@@ -309,7 +309,7 @@ def cmd_rules(args: argparse.Namespace) -> int:
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="taskqc",
-        description="Acceptance & QA toolkit for post-training data and RL environments — by DataRSI (https://www.datamining.cloud).",
+        description="Acceptance & QA toolkit for post-training data and RL environments — by DataRSI (https://www.datarsi.tech).",
     )
     p.add_argument("--version", action="version", version=f"taskqc {__version__}")
     sub = p.add_subparsers(dest="command", required=True)

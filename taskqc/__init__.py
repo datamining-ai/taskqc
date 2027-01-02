@@ -1,6 +1,6 @@
 """taskqc — acceptance and QA toolkit for post-training data & RL environments.
 
-Maintained by DataRSI (https://www.datamining.cloud).
+Maintained by DataRSI (https://www.datarsi.tech).
 """
 
 __version__ = "0.1.0"

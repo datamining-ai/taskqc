@@ -1,10 +1,10 @@
 # taskqc
 
-> The acceptance & QA toolkit for post-training data and RL environments — by **[DataRSI](https://www.datamining.cloud)**.
+> The acceptance & QA toolkit for post-training data and RL environments — by **[DataRSI](https://www.datarsi.tech)**.
 >
 > Catch leaked golden patches, gameable verifiers, out-of-window tasks, synthetic-looking agent traces, and noise-level leaderboard claims **before** they waste your rollout budget or fail buyer acceptance.
 
-[中文说明](README.zh-CN.md) · [Live browser tools (no install)](https://www.datamining.cloud/tools/) · [Rule reference](docs/rules.md) · [GitHub Action guide](docs/github-action.md)
+[中文说明](README.zh-CN.md) · [Live browser tools (no install)](https://www.datarsi.tech/tools/) · [Rule reference](docs/rules.md) · [GitHub Action guide](docs/github-action.md)
 
 ![License](https://img.shields.io/badge/license-MIT-blue) ![Python](https://img.shields.io/badge/python-3.11%2B-orange) ![Dependencies](https://img.shields.io/badge/runtime%20dependencies-zero-brightgreen)
 
@@ -15,19 +15,19 @@ Zero-upload decision & benchmark tools (pure parameter clicks, nothing to upload
 
 | Tool | Direct link |
 | --- | --- |
-| Benchmark Rankings & Comparison Radar | https://www.datamining.cloud/tools/benchmark-radar/ |
-| Model Weakness Diagnosis | https://www.datamining.cloud/tools/model-gaps/ |
-| Eval & Data Blueprint Advisor | https://www.datamining.cloud/tools/eval-advisor/ |
+| Benchmark Rankings & Comparison Radar | https://www.datarsi.tech/tools/benchmark-radar/ |
+| Model Weakness Diagnosis | https://www.datarsi.tech/tools/model-gaps/ |
+| Eval & Data Blueprint Advisor | https://www.datarsi.tech/tools/eval-advisor/ |
 
 Offline QA tools (files stay on your machine in browser memory):
 
 | Tool | Direct link |
 | --- | --- |
-| Task Package QA (TC001–TC015) | https://www.datamining.cloud/tools/package-check/ |
-| Passband & GRPO Signal Filter | https://www.datamining.cloud/tools/passband/ |
-| Agent Trace Audit | https://www.datamining.cloud/tools/trace-audit/ |
-| Benchmark Significance & Sample Size | https://www.datamining.cloud/tools/significance/ |
-| Effective Cost per Accepted Task (TCO) & RFQ Generator | https://www.datamining.cloud/tools/tco/ |
+| Task Package QA (TC001–TC015) | https://www.datarsi.tech/tools/package-check/ |
+| Passband & GRPO Signal Filter | https://www.datarsi.tech/tools/passband/ |
+| Agent Trace Audit | https://www.datarsi.tech/tools/trace-audit/ |
+| Benchmark Significance & Sample Size | https://www.datarsi.tech/tools/significance/ |
+| Effective Cost per Accepted Task (TCO) & RFQ Generator | https://www.datarsi.tech/tools/tco/ |
 
 ---
 
@@ -82,7 +82,7 @@ taskqc tco \
 ```
 
 No-install browser version (runs 100% client-side; your private files never leave your machine):
-`https://www.datamining.cloud/tools/`
+`https://www.datarsi.tech/tools/`
 
 ## Subcommands at a glance
 
@@ -152,8 +152,8 @@ DataRSI builds original, expert-authored task data and executable RL environment
 
 Commercial deliveries follow the same acceptance discipline this toolkit measures: supplier pre-calibrated difficulty windows with rollout evidence, deterministic verifiers tested against reward-hacking samples, hash-synced manifests, license whitelisting, and optional private held-out rotation.
 
-- Website: https://www.datamining.cloud
-- Browser tools: https://www.datamining.cloud/tools/
+- Website: https://www.datarsi.tech
+- Browser tools: https://www.datarsi.tech/tools/
 - Email: contact@datamining.cloud
 
 ## License

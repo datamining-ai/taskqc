@@ -28,9 +28,9 @@ dependencies = []
 taskqc = "taskqc.cli:main"
 
 [project.urls]
-Homepage = "https://www.datamining.cloud"
+Homepage = "https://www.datarsi.tech"
 Repository = "https://github.com/datamining-ai/taskqc"
-WebTools = "https://www.datamining.cloud/tools/"
+WebTools = "https://www.datarsi.tech/tools/"
 
 [tool.setuptools.packages.find]
 include = ["taskqc*"]
